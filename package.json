@@ -1,9 +1,12 @@
 {
-  "name": "ensembl-mcp-server",
+  "name": "@iflow-mcp/ensembl-mcp-server",
   "version": "1.0.0",
   "description": "Model Context Protocol server for Ensembl genomics database",
   "type": "module",
   "main": "index.ts",
+  "bin": {
+    "ensembl-mcp-server": "dist/index.js"
+  },
   "scripts": {
     "build": "tsc",
     "start": "tsx index.ts",
